@@ -6,7 +6,7 @@ With the advent of Deep Learning Techniques researchers and industrialist are ap
 
 # Data
 
-We use the publicly available data from University of Massachusetts SMART data. The data can be accessed from  .
+We use the publicly available data from University of Massachusetts SMART data. The data can be accessed from [http://traces.cs.umass.edu/index.php/Smart/Smart](http://traces.cs.umass.edu/index.php/Smart/Smart) .
 
 # References
 1) Cheng Y., Xu C., Mashima D., Thing V.L.L., Wu Y. (2017) PowerLSTM: Power Demand Forecasting Using Long Short-Term Memory Neural Network. In: Cong G., Peng WC., Zhang W., Li C., Sun A. (eds) Advanced Data Mining and Applications. ADMA 2017. Lecture Notes in Computer Science, vol 10604. Springer, Cham . (https://link.springer.com/chapter/10.1007/978-3-319-69179-4_51 )
